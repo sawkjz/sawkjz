@@ -89,10 +89,13 @@
   <img src="https://img.shields.io/badge/HTML5-dedede?style=for-the-badge&logo=html5&logoColor=black" />
   <img src="https://img.shields.io/badge/CSS3-584a40?style=for-the-badge&logo=css&logoColor=white" />
   <img src="https://img.shields.io/badge/JavaScript-b6a899?style=for-the-badge&logo=javascript&logoColor=white" />
-  <img src="https://img.shields.io/badge/PHP-0d1117?style=for-the-badge&logo=php&logoColor=white" />
-  <img src="https://img.shields.io/badge/SQL-dedede?style=for-the-badge&logo=mysql&logoColor=black" />
+  <img src="https://img.shields.io/badge/TypeScript-0d1117?style=for-the-badge&logo=typescript&logoColor=white" />
   <img src="https://img.shields.io/badge/Figma-584a40?style=for-the-badge&logo=figma&logoColor=white" />
-  <img src="https://img.shields.io/badge/C++-b6a899?style=for-the-badge&logo=cplusplus&logoColor=white" />
+  <br>
+  <img src="https://img.shields.io/badge/Python-dedede?style=for-the-badge&logo=python&logoColor=black" />
+  <img src="https://img.shields.io/badge/SQL-584a40?style=for-the-badge&logo=mysql&logoColor=white" />
+  <img src="https://img.shields.io/badge/Supabase-b6a899?style=for-the-badge&logo=supabase&logoColor=white" />
+  <img src="https://img.shields.io/badge/Cloudflare-0d1117?style=for-the-badge&logo=cloudflare&logoColor=white" />
 </div>
 
 <br>
